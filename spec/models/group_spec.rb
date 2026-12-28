@@ -98,6 +98,7 @@ describe Group do
     it "has the expected child group types" do
       expect(described_class.possible_children).to eq [
         Group::Projekte,
+        Group::Stammesversammlung,
         Group::Mitglieder,
         Group::HeimZeltplatzLiegenschaft,
         Group::GruppierungsspezifischesGremium,
@@ -142,6 +143,18 @@ describe Group do
     describe group_type do
       it "has the Arbeitsbereiche Biber and Jungpfadfinder*innen" do
         expect(described_class.possible_children).to include(*dpsg_stufen)
+      end
+    end
+  end
+
+  describe "Versammlungen (hitobito/hitobito_dpsg#41)" do
+    [Group::Bundesversammlung, Group::Landesversammlung, Group::Bezirksversammlung,
+      Group::Stammesversammlung].each do |versammlung|
+      it "has the same roles without permissions in #{versammlung.name}" do
+        expect(versammlung.role_types.map(&:label)).to eq ["Versammlungsleitung",
+          "Protokollführung", "Technik", "Moderation", "Mitglied (stimmberechtigt)",
+          "Mitglied (beratend)", "Gast"]
+        expect(versammlung.role_types.flat_map(&:permissions)).to be_empty
       end
     end
   end

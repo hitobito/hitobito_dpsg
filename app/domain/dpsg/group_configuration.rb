@@ -6,6 +6,8 @@
 #  https://github.com/hitobito/hitobito_dpsg.
 
 # Passt die mit dem BdP geteilte Gruppenstruktur an die DPSG an.
+#
+# rubocop:disable Metrics/MethodLength -- plain lists of types
 module Dpsg::GroupConfiguration
   module_function
 
@@ -14,6 +16,7 @@ module Dpsg::GroupConfiguration
     configure_dioezese
     configure_bezirk
     configure_stamm
+    configure_versammlungen
   end
 
   def configure_bund
@@ -34,8 +37,48 @@ module Dpsg::GroupConfiguration
   end
 
   def configure_stamm
-    Group::Stamm.children Group::Projekte
+    Group::Stamm.children Group::Projekte, Group::Stammesversammlung
     Group::Stamm.possible_children -= [Group::StammArbeitsbereiche]
     Group::Gruppen.children Group::StammGruppeBiber, Group::StammGruppeJungpfadfinder
   end
+
+  def configure_versammlungen
+    Group::Bundesversammlung.role_types = [
+      Group::Bundesversammlung::Versammlungsleitung,
+      Group::Bundesversammlung::Protokollfuehrung,
+      Group::Bundesversammlung::Technik,
+      Group::Bundesversammlung::Moderation,
+      Group::Bundesversammlung::MitgliedStimmberechtigt,
+      Group::Bundesversammlung::MitgliedBeratend,
+      Group::Bundesversammlung::Gast
+    ]
+    Group::Landesversammlung.role_types = [
+      Group::Landesversammlung::Versammlungsleitung,
+      Group::Landesversammlung::Protokollfuehrung,
+      Group::Landesversammlung::Technik,
+      Group::Landesversammlung::Moderation,
+      Group::Landesversammlung::MitgliedStimmberechtigt,
+      Group::Landesversammlung::MitgliedBeratend,
+      Group::Landesversammlung::Gast
+    ]
+    Group::Bezirksversammlung.role_types = [
+      Group::Bezirksversammlung::Versammlungsleiter,
+      Group::Bezirksversammlung::Protokollführer,
+      Group::Bezirksversammlung::Techniker,
+      Group::Bezirksversammlung::Moderation,
+      Group::Bezirksversammlung::MitgliedStimmberechtigt,
+      Group::Bezirksversammlung::MitgliedBeratend,
+      Group::Bezirksversammlung::Gast
+    ]
+    Group::Stammesversammlung.role_types = [
+      Group::Stammesversammlung::Versammlungsleitung,
+      Group::Stammesversammlung::Protokollfuehrung,
+      Group::Stammesversammlung::Technik,
+      Group::Stammesversammlung::Moderation,
+      Group::Stammesversammlung::MitgliedStimmberechtigt,
+      Group::Stammesversammlung::MitgliedBeratend,
+      Group::Stammesversammlung::Gast
+    ]
+  end
 end
+# rubocop:enable Metrics/MethodLength
