@@ -66,15 +66,11 @@ of the "Deutsche Pfadfinder*innenschaft Sankt Georg"
       * Inklusion
       * Wachstum und Stämme
       * Sonstiger Arbeitsbereich
-    * Diözesanverband < Bundesebene
-      * Diözesanverband
         * Diözesansmitgliederverwalter*in: 2FA [:layer_and_below_full, :contact_data, :assign_restricted_fee_kinds]
         * Erfasser*in Führungszeugnis: 2FA [:layer_and_below_read, :group_and_below_efz]
-        * Kassenprüfer*in: []
         * Stammeskompass-Moderator*in: []
         * Diözesansmitarbeiter*in: []
         * Juleica-Inhaber*in: []
-        * Materialwart*in: []
         * Bundesdelegierte*r: []
         * Ersatz-Bundesdelegierte*r: []
         * Bundeslager Unterlagerleiter*in: []
@@ -93,7 +89,6 @@ of the "Deutsche Pfadfinder*innenschaft Sankt Georg"
         * Diözesansgeschäftsführer*in: 2FA [:layer_and_below_full, :contact_data, :finance]
         * Hauptamtliche Sachbearbeiter*in: 2FA [:layer_and_below_read, :contact_data]
         * Hauptamtliche Referent*in: 2FA [:layer_and_below_read, :contact_data]
-        * Hauptamtliche*r: 2FA [:contact_data]
       * Diözesansversammlung
         * Versammlungsleiter*in: []
         * Protokollführer*in: []
@@ -120,18 +115,14 @@ of the "Deutsche Pfadfinder*innenschaft Sankt Georg"
       * Inklusion
       * Wachstum und Stämme
       * Sonstiger Arbeitsbereich
-    * Bezirk < Diözesanverband
-      * Bezirk
         * Bezirkssprecher*in: 2FA [:layer_and_below_read, :contact_data]
         * Stv. Bezirkssprecher*in: 2FA [:layer_and_below_read, :contact_data]
         * Bezirksschatzmeister*in: 2FA [:layer_and_below_read, :contact_data]
         * Stv. Bezirksschatzmeister*in: 2FA [:layer_and_below_read, :contact_data]
         * Bezirksbeautragte*r: []
         * Erfasser*in Führungszeugnis: 2FA [:group_and_below_efz]
-        * Kassenprüfer*in: []
       * Bezirksgeschäftsstelle
         * Hauptamtliche*r: 2FA [:group_read]
-      * Bezirksversammlung
         * Versammlungsleiter*in: []
         * Protokollführer*in: []
         * Techniker*in: []
@@ -157,8 +148,6 @@ of the "Deutsche Pfadfinder*innenschaft Sankt Georg"
       * Inklusion
       * Wachstum und Stämme
       * Sonstiger Arbeitsbereich
-    * Stamm < Bezirk, Diözesanverband
-      * Stamm
         * Stammesführer*in: [:layer_and_below_read]
         * Stv. Stammesführer*in: [:layer_and_below_read]
         * Stammesschatzmeister*in: [:layer_and_below_read, :finance]
@@ -166,13 +155,9 @@ of the "Deutsche Pfadfinder*innenschaft Sankt Georg"
         * Empfänger*in Aufnahmeantrag in Stammesführung: []
         * Stammesmitgliederverwalter*in: 2FA [:layer_and_below_full]
         * Erfasser*in Führungszeugnis: 2FA [:layer_and_below_read, :group_and_below_efz]
-        * Kassenprüfer*in: []
         * Zuschussbeauftrage*r: []
         * Ansprechperson Bundeslager: []
         * Stammeskämmerer*in: []
-        * Materialwart*in: []
-        * Ansprechperson Heimvermietung: []
-        * Heimwart*in: []
         * Juleica-Inhaber*in: []
         * Stammesbeauftragte*r: []
         * Diözesansdelegierte*r: []
@@ -200,32 +185,23 @@ of the "Deutsche Pfadfinder*innenschaft Sankt Georg"
       * Inklusion
       * Wachstum und Stämme
       * Sonstiger Arbeitsbereich
-      * Gruppen
       * Biber
         * Leiter*in: [:group_read]
         * Hilfsleiter*in: [:group_read]
         * Mitglied: []
-      * Jungpfadfinder*innen
         * Leiter*in: [:group_read]
         * Hilfsleiter*in: [:group_read]
         * Mitglied: []
-      * Wölflinge
         * Leiter*in: [:group_read]
         * Hilfsleiter*in: [:group_read]
         * Mitglied: []
-      * Pfadfinder*innen
         * Leiter*in: [:group_read]
         * Hilfsleiter*in: [:group_read]
         * Mitglied: []
-      * Rover
         * Leiter*in: [:group_read]
         * Hilfsleiter*in: [:group_read]
         * Mitglied: []
-    * Global
-      * Mitglieder
-        * Ordentliche Mitgliedschaft: []
         * Fördermitgliedschaft: []
-        * Zweitmitgliedschaft: []
       * Heim/Zeltplatz/Liegenschaft
         * Ansprechperson Vermietung: []
         * Heim-/Hauswart: []

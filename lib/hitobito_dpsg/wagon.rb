@@ -21,21 +21,9 @@ module HitobitoDpsg
 
     config.to_prepare do # rubocop:disable Metrics/BlockLength
       # extend application classes here
-      # Group.include Dpsg::Group
+      # Group types first, as the memberships below refer to them.
 
-      %i[Bezirk Bund Land Stamm].each do |prefix|
-        ::Group.const_get("#{prefix}Arbeitsbereiche").children(
-          ::Group.const_get("#{prefix}Biber"),
-          ::Group.const_get("#{prefix}Jungpfadfinderstufe")
-        )
-
-        ::Group.const_get("#{prefix}Stufen").children(
-          ::Group.const_get("#{prefix}Biber"),
-          ::Group.const_get("#{prefix}Jungpfadfinderstufe")
-        )
-      end
-
-      ::Group::Gruppen.children ::Group::StammGruppeBiber, ::Group::StammGruppeJungpfadfinder
+      Dpsg::GroupConfiguration.configure
 
       Group::Stamm.used_attributes += [:eingeschraenkt]
       [Group::Bundesebene, Group::Landesverband, Group::Bezirk, Group::Stamm].each do |layer_group|

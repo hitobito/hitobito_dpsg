@@ -9,4 +9,26 @@ require "spec_helper"
 
 describe Group do
   include_examples "group types"
+
+  describe "Mitglieder and Projekte (hitobito/hitobito_dpsg#40)" do
+    it "has Mitglieder in a Bezirk by default" do
+      expect(Group::Bezirk.possible_children).to include(Group::Mitglieder)
+
+      bezirk = Fabricate(Group::Bezirk.sti_name, parent: Fabricate(Group::Landesverband.sti_name,
+        parent: groups(:root)))
+
+      expect(bezirk.children.map(&:class)).to include(Group::Mitglieder)
+    end
+
+    [Group::Bundesebene, Group::Landesverband, Group::Bezirk, Group::Stamm].each do |layer|
+      it "allows Projekte in #{layer.label}" do
+        expect(layer.possible_children.count(Group::Projekte)).to eq 1
+      end
+    end
+
+    it "has no Arbeitsbereiche in a Stamm" do
+      expect(Group::Stamm.possible_children).not_to include(Group::StammArbeitsbereiche)
+      expect(Group.all_types).not_to include(Group::StammArbeitsbereiche, Group::StammStufen)
+    end
+  end
 end
