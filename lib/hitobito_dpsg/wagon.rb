@@ -21,8 +21,8 @@ module HitobitoDpsg
 
     config.to_prepare do # rubocop:disable Metrics/BlockLength
       # extend application classes here
-      # Group types first, as the memberships below refer to them.
 
+      # Group types first, the role prerequisites below are derived from them.
       Dpsg::GroupConfiguration.configure
 
       Group::Stamm.used_attributes += [:eingeschraenkt]

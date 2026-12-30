@@ -5,10 +5,7 @@
 #  or later. See the COPYING file at the top-level directory or at
 #  https://github.com/hitobito/hitobito_dpsg.
 
-# Gruppentypen und Rollen der DPSG. Erweitert die mit dem BdP gemeinsamen Gruppentypen um die
-# DPSG-spezifischen und blendet Rollen und Gruppentypen aus, die es in der DPSG nicht gibt.
-#
-# rubocop:disable Metrics/ModuleLength, Metrics/MethodLength, Metrics/AbcSize -- plain lists of types
+# Passt die mit dem BdP geteilte Gruppenstruktur an die DPSG an.
 module Dpsg::GroupConfiguration
   module_function
 
@@ -42,4 +39,3 @@ module Dpsg::GroupConfiguration
     Group::Gruppen.children Group::StammGruppeBiber, Group::StammGruppeJungpfadfinder
   end
 end
-# rubocop:enable Metrics/ModuleLength, Metrics/MethodLength, Metrics/AbcSize
