@@ -361,11 +361,9 @@ de:
         one: Arbeitsbereiche
         other: Arbeitsbereiche
 
-
       group/stamm_woelflingsstufe:
         one: Wölflingsstufe
         other: Arbeitsbereiche
-
 
       group/stamm_pfadfinderstufe:
         one: Pfadfinder*innenstufe
@@ -519,7 +517,6 @@ de:
       group/stamm:
         one: Stamm
         other: Stämme
-
 
       ### ROLES
 
@@ -895,4 +892,3 @@ de:
       group:
         stamm_typen:
           other: Siedlung
-
