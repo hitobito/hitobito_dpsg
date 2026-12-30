@@ -10,3 +10,22 @@ Fabrication.configure do |config|
     "../hitobito_dpsg/spec/fabricators"]
   config.path_prefix = Rails.root
 end
+
+require HitobitoPfadiDe::Wagon.root.join("spec", "support", "group_pflichtfelder").to_s
+
+Fabrication.manager.load_definitions if Fabrication.manager.empty?
+
+Fabrication.manager[Group::Landesverband.name.to_sym].process_block do
+  street { GroupPflichtfelder::SITZANSCHRIFT[:street] }
+  housenumber { GroupPflichtfelder::SITZANSCHRIFT[:housenumber] }
+  zip_code { GroupPflichtfelder::SITZANSCHRIFT[:zip_code] }
+  town { GroupPflichtfelder::SITZANSCHRIFT[:town] }
+end
+
+Fabrication.manager[Group::Stamm.name.to_sym].process_block do
+  street { GroupPflichtfelder::STAMM[:street] }
+  housenumber { GroupPflichtfelder::STAMM[:housenumber] }
+  zip_code { GroupPflichtfelder::STAMM[:zip_code] }
+  town { GroupPflichtfelder::STAMM[:town] }
+  stamm_typ { GroupPflichtfelder::STAMM[:stamm_typ] }
+end

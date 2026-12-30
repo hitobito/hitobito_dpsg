@@ -169,10 +169,7 @@ describe Role do
           Group::Stamm::Stammesschatzmeister,
           Group::Stamm::Stammesmitgliederverwaltung,
           Group::Stamm::Stammesgeschaeftsstelle,
-          Group::Stamm::LandesdelegiertErsatz,
-          Group::StammWoelflingsstufe::Beauftragt,
-          Group::StammStufen::AKLeitung,
-          Group::StammIntaktPsychischeGesundheit::AKMitarbeiter].each do |type|
+          Group::Stamm::LandesdelegiertErsatz].each do |type|
           expect(type.dependent_role_configurations).to depend_on_active_membership(:layer)
         end
       end
@@ -200,7 +197,7 @@ describe Role do
           Group::Stamm::Kassenpruefung,
           Group::Stamm::ErfassungFuehrungszeugnis,
           Group::Stamm::EmpfaengerAufnahmeantragStammesfuehrung,
-          Group::StammWoelflingsstufe::AKFreierMitarbeiter,
+          Group::BezirkWoelflingsstufe::AKFreierMitarbeiter,
           Group::Landesverband::Datenschutzbeauftragt,
           Group::Landesverband::BundeslagerMitarbeitUnterlager,
           Group::Bezirksversammlung::Versammlungsleiter,
@@ -253,6 +250,15 @@ describe Role do
 
       expect(mitarbeiter.reload.end_on).to eq(Date.current)
       expect(roles(:member).reload.end_on).to eq(Date.current)
+    end
+  end
+
+  describe "memberships in a Bezirk (hitobito/hitobito_dpsg#40)" do
+    it "accepts an Ordentliche Mitgliedschaft with a fee kind" do
+      role = Group::Mitglieder::OrdentlicheMitgliedschaft.create!(person: people(:admin),
+        group: groups(:bezirk_mitglieder), fee_kind: fee_kinds(:top_fee_kind))
+
+      expect(role.reload.fee_kind).to eq(fee_kinds(:top_fee_kind))
     end
   end
 end

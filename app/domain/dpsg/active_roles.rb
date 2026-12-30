@@ -79,8 +79,7 @@ module Dpsg::ActiveRoles
     def in_stamm
       [
         *Group::Gruppen.possible_children.flat_map(&:role_types),
-        *STAMM_ROLES,
-        *arbeitsbereich_roles(Group::StammArbeitsbereiche)
+        *STAMM_ROLES
       ]
     end
 

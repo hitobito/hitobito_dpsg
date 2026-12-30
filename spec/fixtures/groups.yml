@@ -7,7 +7,7 @@
 root:
   parent:
   lft: 1
-  rgt: 14
+  rgt: 20
   name: Hauptgruppe
   type: Group::Bundesebene
   email: root@example.net
@@ -15,50 +15,80 @@ root:
   town: Neu Carlscheid
   layer_group_id: <%= ActiveRecord::FixtureSet.identify(:root) %>
 
-adler:
+dioezese:
   parent: root
   lft: 2
-  rgt: 9
+  rgt: 19
+  name: Diözesanverband Nord
+  type: Group::Landesverband
+  street: Hauptstraße
+  housenumber: 12
+  zip_code: 20095
+  town: Hamburg
+  layer_group_id: <%= ActiveRecord::FixtureSet.identify(:dioezese) %>
+
+bezirk:
+  parent: dioezese
+  lft: 3
+  rgt: 14
+  name: Bezirk Küste
+  type: Group::Bezirk
+  layer_group_id: <%= ActiveRecord::FixtureSet.identify(:bezirk) %>
+
+bezirk_mitglieder:
+  parent: bezirk
+  lft: 4
+  rgt: 5
+  name: Mitglieder
+  type: Group::Mitglieder
+  layer_group_id: <%= ActiveRecord::FixtureSet.identify(:bezirk) %>
+
+adler:
+  parent: bezirk
+  lft: 6
+  rgt: 13
   name: Stamm Adler
   type: Group::Stamm
   layer_group_id: <%= ActiveRecord::FixtureSet.identify(:adler) %>
+  landesverband_id: <%= ActiveRecord::FixtureSet.identify(:dioezese) %>
 
 adler_mitglieder:
   parent: adler
-  lft: 3
-  rgt: 4
+  lft: 7
+  rgt: 8
   name: Mitglieder
   type: Group::Mitglieder
   layer_group_id: <%= ActiveRecord::FixtureSet.identify(:adler) %>
 
 adler_gruppen:
   parent: adler
-  lft: 5
-  rgt: 8
+  lft: 9
+  rgt: 12
   name: Gruppen
   type: Group::Gruppen
   layer_group_id: <%= ActiveRecord::FixtureSet.identify(:adler) %>
 
 adler_pfadfinder:
   parent: adler_gruppen
-  lft: 6
-  rgt: 7
+  lft: 10
+  rgt: 11
   name: Pfadfinder*innen
   type: Group::StammGruppePfadfinder
   layer_group_id: <%= ActiveRecord::FixtureSet.identify(:adler) %>
 
 biber:
-  parent: root
-  lft: 10
-  rgt: 13
+  parent: dioezese
+  lft: 15
+  rgt: 18
   name: Stamm Biber
   type: Group::Stamm
   layer_group_id: <%= ActiveRecord::FixtureSet.identify(:biber) %>
+  landesverband_id: <%= ActiveRecord::FixtureSet.identify(:dioezese) %>
 
 biber_mitglieder:
   parent: biber
-  lft: 11
-  rgt: 12
+  lft: 16
+  rgt: 17
   name: Mitglieder
   type: Group::Mitglieder
   layer_group_id: <%= ActiveRecord::FixtureSet.identify(:biber) %>
