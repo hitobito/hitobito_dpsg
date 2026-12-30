@@ -252,4 +252,13 @@ describe Role do
       expect(roles(:member).reload.end_on).to eq(Date.current)
     end
   end
+
+  describe "memberships in a Bezirk (hitobito/hitobito_dpsg#40)" do
+    it "accepts an Ordentliche Mitgliedschaft with a fee kind" do
+      role = Group::Mitglieder::OrdentlicheMitgliedschaft.create!(person: people(:admin),
+        group: groups(:bezirk_mitglieder), fee_kind: fee_kinds(:top_fee_kind))
+
+      expect(role.reload.fee_kind).to eq(fee_kinds(:top_fee_kind))
+    end
+  end
 end
