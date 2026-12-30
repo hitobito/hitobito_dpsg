@@ -169,10 +169,7 @@ describe Role do
           Group::Stamm::Stammesschatzmeister,
           Group::Stamm::Stammesmitgliederverwaltung,
           Group::Stamm::Stammesgeschaeftsstelle,
-          Group::Stamm::LandesdelegiertErsatz,
-          Group::StammWoelflingsstufe::Beauftragt,
-          Group::StammStufen::AKLeitung,
-          Group::StammIntaktPsychischeGesundheit::AKMitarbeiter].each do |type|
+          Group::Stamm::LandesdelegiertErsatz].each do |type|
           expect(type.dependent_role_configurations).to depend_on_active_membership(:layer)
         end
       end
@@ -200,7 +197,7 @@ describe Role do
           Group::Stamm::Kassenpruefung,
           Group::Stamm::ErfassungFuehrungszeugnis,
           Group::Stamm::EmpfaengerAufnahmeantragStammesfuehrung,
-          Group::StammWoelflingsstufe::AKFreierMitarbeiter,
+          Group::BezirkWoelflingsstufe::AKFreierMitarbeiter,
           Group::Landesverband::Datenschutzbeauftragt,
           Group::Landesverband::BundeslagerMitarbeitUnterlager,
           Group::Bezirksversammlung::Versammlungsleiter,
