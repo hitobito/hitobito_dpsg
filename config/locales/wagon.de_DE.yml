@@ -361,17 +361,9 @@ de_DE:
         one: Arbeitsbereiche
         other: Arbeitsbereiche
 
-      group/stamm_biber:
-        one: Biber
-        other: Biber
-
       group/stamm_woelflingsstufe:
         one: Wölflingsstufe
         other: Arbeitsbereiche
-
-      group/stamm_jungpfadfinderstufe:
-        one: Jungpfadfinder*innenstufe
-        other: Jungpfadfinder*innenstufe
 
       group/stamm_pfadfinderstufe:
         one: Pfadfinder*innenstufe
