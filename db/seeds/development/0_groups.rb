@@ -66,6 +66,14 @@ bezirke.each do |l|
   seeder.seed_social_accounts(l)
 end
 
+bezirk_projekte = Group::Projekte.seed(:parent_id,
+  {name: Group::Projekte.label,
+   parent_id: bezirke[0].id}).first
+
+Group::Projekt.seed(:name, :parent_id,
+  {name: "Bezirkslager",
+   parent_id: bezirk_projekte.id})
+
 staemme = Group::Stamm.seed(:name, :parent_id,
   {name: "Mauersegler",
    parent_id: bezirke[0].id
