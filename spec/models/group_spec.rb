@@ -88,8 +88,7 @@ describe Group do
     end
 
     it "creates the Mitglieder with a new Bezirk" do
-      bezirk = Fabricate(Group::Bezirk.sti_name, parent: Fabricate(Group::Landesverband.sti_name,
-        parent: groups(:root)))
+      bezirk = Fabricate(Group::Bezirk.sti_name, parent: groups(:dioezese))
 
       expect(bezirk.children.map(&:class)).to eq [Group::Mitglieder]
     end
