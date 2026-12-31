@@ -20,20 +20,25 @@ of the "Deutsche Pfadfinder*innenschaft Sankt Georg"
         * Bundesschatzmeister*in: 2FA [:layer_and_below_full, :contact_data, :layer_and_below_finance, :assign_restricted_fee_kinds]
         * Stv. Bundesschatzmeister*in: 2FA [:layer_and_below_full, :contact_data, :layer_and_below_finance, :assign_restricted_fee_kinds]
         * Empfänger*in Aufnahmeantrag Über18: []
-      * Bundesgeschäftsstelle
+      * Bundesbüro
         * Bundesgeschäftsführer*in: 2FA [:layer_and_below_full, :admin, :contact_data, :layer_and_below_finance, :assign_restricted_fee_kinds]
         * Mitgliederverwalter*in Bund: 2FA [:layer_and_below_full, :admin, :contact_data, :layer_and_below_finance, :assign_restricted_fee_kinds]
         * Hauptamtliche Sachbearbeiter*in: 2FA [:layer_and_below_full, :contact_data, :assign_restricted_fee_kinds]
         * Hauptamtliche Referent*in: 2FA [:layer_and_below_read, :contact_data, :assign_restricted_fee_kinds]
         * Hauptamtliche*r: 2FA [:contact_data, :assign_restricted_fee_kinds]
+        * Abteilungsleiter*in: 2FA [:contact_data]
       * Ombudsrat
         * Mitglied: [:group_read_contact_data]
       * Betrieb
         * Geschäftsführer*in: []
-      * Versammlung
+      * Bundesversammlung
         * Versammlungsleitung: []
         * Protokollführung: []
         * Technik: []
+        * Moderation: []
+        * Mitglied (stimmberechtigt): []
+        * Mitglied (beratend): []
+        * Gast: []
       * Arbeitsbereiche
       * Stufen
         * Bundesbeauftragte*r: [:layer_and_below_read, :contact_data]
@@ -155,15 +160,19 @@ of the "Deutsche Pfadfinder*innenschaft Sankt Georg"
         * Stv. Diözesansschatzmeister*in: 2FA [:layer_and_below_read, :contact_data, :layer_and_below_finance, :assign_restricted_fee_kinds]
         * Empfänger*in Aufnahmeantrag LV Unter18: []
         * Empfänger*in Aufnahmeantrag LV Über18: []
-      * Diözesansgeschäftsstelle
+      * Diözesanbüro
         * Diözesansgeschäftsführer*in: 2FA [:layer_and_below_full, :contact_data, :layer_and_below_finance]
         * Hauptamtliche Sachbearbeiter*in: 2FA [:layer_and_below_read, :contact_data]
         * Hauptamtliche Referent*in: 2FA [:layer_and_below_read, :contact_data]
         * Hauptamtliche*r: 2FA [:contact_data]
       * Diözesansversammlung
-        * Versammlungsleiter*in: []
-        * Protokollführer*in: []
-        * Techniker*in: []
+        * Versammlungsleitung: []
+        * Protokollführung: []
+        * Technik: []
+        * Moderation: []
+        * Mitglied (stimmberechtigt): []
+        * Mitglied (beratend): []
+        * Gast: []
       * Arbeitsbereiche
       * Stufen
         * Landesbeauftragte*r: [:layer_and_below_read, :contact_data]
@@ -271,12 +280,16 @@ of the "Deutsche Pfadfinder*innenschaft Sankt Georg"
         * Bezirksbeautragte*r: []
         * Erfasser*in Führungszeugnis: 2FA [:layer_and_below_efz]
         * Kassenprüfer*in: []
-      * Bezirksgeschäftsstelle
+      * Bezirksbüro
         * Hauptamtliche*r: 2FA [:group_read_contact_data]
       * Bezirksversammlung
-        * Versammlungsleiter*in: []
-        * Protokollführer*in: []
-        * Techniker*in: []
+        * Versammlungsleitung: []
+        * Protokollführung: []
+        * Technik: []
+        * Moderation: []
+        * Mitglied (stimmberechtigt): []
+        * Mitglied (beratend): []
+        * Gast: []
       * Arbeitsbereiche
       * Stufen
         * Bezirksbeauftragte*r: [:layer_and_below_read_details]
@@ -396,6 +409,14 @@ of the "Deutsche Pfadfinder*innenschaft Sankt Georg"
         * Ersatz-Diözesansdelegierte*r: []
         * Bezirksdelegierte*r: []
         * Stammesgeschäftsstelle: []
+      * Stammesversammlung
+        * Versammlungsleitung: []
+        * Protokollführung: []
+        * Technik: []
+        * Moderation: []
+        * Mitglied (stimmberechtigt): []
+        * Mitglied (beratend): []
+        * Gast: []
       * Eltern
         * Adressverwaltung: [:group_and_below_full]
         * Elternteil: []

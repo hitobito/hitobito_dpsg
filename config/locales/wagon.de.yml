@@ -19,8 +19,8 @@ de:
         other: Bundesvorstände
 
       group/bundesgeschaeftsstelle:
-        one: Bundesgeschäftsstelle
-        other: Bundesgeschäftsstellen
+        one: Bundesbüro
+        other: Bundesbüros
 
       group/ombudsrat:
         one: Ombudsrat
@@ -31,8 +31,8 @@ de:
         other: Betriebe
 
       group/bundesversammlung:
-        one: Versammlung
-        other: Versammlungen
+        one: Bundesversammlung
+        other: Bundesversammlungen
 
       group/projekte:
         one: Projekte
@@ -495,8 +495,8 @@ de:
         other: Diözesansvorstände
 
       group/landesgeschaeftsstelle:
-        one: Diözesansgeschäftsstelle
-        other: Diözesansgeschäftsstellen
+        one: Diözesanbüro
+        other: Diözesanbüros
 
       group/landesversammlung:
         one: Diözesansversammlung
@@ -507,8 +507,8 @@ de:
         other: Bezirke
 
       group/bezirksgeschaeftsstelle:
-        one: Bezirksgeschäftsstelle
-        other: Bezirksgeschäftsstellen
+        one: Bezirksbüro
+        other: Bezirksbüros
 
       group/bezirksversammlung:
         one: Bezirksversammlung
@@ -517,6 +517,10 @@ de:
       group/stamm:
         one: Stamm
         other: Stämme
+
+      group/stammesversammlung:
+        one: Stammesversammlung
+        other: Stammesversammlungen
 
       ### ROLES
 
@@ -585,6 +589,18 @@ de:
       group/bundesversammlung/technik:
         one: Technik
         description: Technik
+      group/bundesversammlung/moderation:
+        one: Moderation
+        description: Moderation
+      group/bundesversammlung/mitglied_stimmberechtigt:
+        one: Mitglied (stimmberechtigt)
+        description: Mitglied (stimmberechtigt)
+      group/bundesversammlung/mitglied_beratend:
+        one: Mitglied (beratend)
+        description: Mitglied (beratend)
+      group/bundesversammlung/gast:
+        one: Gast
+        description: Gast
 
       group/projekt/lagerleitung:
         one: Lagerleiter*in
@@ -735,14 +751,26 @@ de:
         description: Hauptamtliche*r
 
       group/landesversammlung/versammlungsleitung:
-        one: Versammlungsleiter*in
-        description: Versammlungsleiter*in
+        one: Versammlungsleitung
+        description: Versammlungsleitung
       group/landesversammlung/protokollfuehrung:
-        one: Protokollführer*in
-        description: Protokollführer*in
+        one: Protokollführung
+        description: Protokollführung
       group/landesversammlung/technik:
-        one: Techniker*in
-        description: Techniker*in
+        one: Technik
+        description: Technik
+      group/landesversammlung/moderation:
+        one: Moderation
+        description: Moderation
+      group/landesversammlung/mitglied_stimmberechtigt:
+        one: Mitglied (stimmberechtigt)
+        description: Mitglied (stimmberechtigt)
+      group/landesversammlung/mitglied_beratend:
+        one: Mitglied (beratend)
+        description: Mitglied (beratend)
+      group/landesversammlung/gast:
+        one: Gast
+        description: Gast
 
       group/bezirk/bezirkssprecher:
         one: Bezirkssprecher*in
@@ -771,14 +799,27 @@ de:
         description: Hauptamtliche*r
 
       group/bezirksversammlung/versammlungsleiter:
-        one: Versammlungsleiter*in
-        description: Versammlungsleiter*in
+        one: Versammlungsleitung
+        description: Versammlungsleitung
       group/bezirksversammlung/protokollführer:
-        one: Protokollführer*in
-        description: Protokollführer*in
+        one: Protokollführung
+        description: Protokollführung
       group/bezirksversammlung/techniker:
-        one: Techniker*in
-        description: Techniker*in
+        one: Technik
+        description: Technik
+      group/bezirksversammlung/moderation:
+        one: Moderation
+        description: Moderation
+      group/bezirksversammlung/mitglied_stimmberechtigt:
+        one: Mitglied (stimmberechtigt)
+        description: Mitglied (stimmberechtigt)
+      group/bezirksversammlung/mitglied_beratend:
+        one: Mitglied (beratend)
+        description: Mitglied (beratend)
+      group/bezirksversammlung/gast:
+        one: Gast
+        description: Gast
+
 
       group/stamm/stammesfuehrung:
         one: Stammesführer*in
@@ -888,6 +929,28 @@ de:
       group/stamm_gruppe_pfadfinder/hilfsleitung:
         one: Hilfsleiter*in
         description: Hilfsleiter*in
+
+      group/stammesversammlung/versammlungsleitung:
+        one: Versammlungsleitung
+        description: Versammlungsleitung
+      group/stammesversammlung/protokollfuehrung:
+        one: Protokollführung
+        description: Protokollführung
+      group/stammesversammlung/technik:
+        one: Technik
+        description: Technik
+      group/stammesversammlung/moderation:
+        one: Moderation
+        description: Moderation
+      group/stammesversammlung/mitglied_stimmberechtigt:
+        one: Mitglied (stimmberechtigt)
+        description: Mitglied (stimmberechtigt)
+      group/stammesversammlung/mitglied_beratend:
+        one: Mitglied (beratend)
+        description: Mitglied (beratend)
+      group/stammesversammlung/gast:
+        one: Gast
+        description: Gast
     attributes:
       group:
         stamm_typen:
